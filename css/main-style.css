@@ -1,0 +1,299 @@
+/* CUSTOM FONTS nakuha ko na montserrat ko sir */
+@font-face {
+    font-family: Montserrat;
+    src: url('../assets/fonts/montserrat-regular.ttf');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: Montserrat;
+    src: url('../assets/fonts/montserrat-semibold.ttf');
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: Montserrat;
+    src: url('../assets/fonts/montserrat-bold.ttf');
+    font-weight: 700;
+}
+
+:root {
+    --bs-body-font-family: Montserrat, sans-serif;
+}
+
+body {
+    font-family: Montserrat, sans-serif;
+}
+
+/* NAV BAR */
+.navbar {
+    background-color: #151515;
+    padding: 10px 20px;
+    border-bottom: 5px solid;
+    border-image: linear-gradient(to right,
+        #00E5C3 33.33%,
+        #FFE000 33.33% 66.66%,
+        #F50078 66.66%) 1;
+}
+
+.navbar .nav-link {
+    color: #E5E5E5;
+    font-weight: bold;
+}
+
+.navbar .nav-link.active {
+    color: #00E5C3;
+}
+
+.navbar .nav-link:hover {
+    color: #F50078;
+}
+
+/* MOBILE NAVI */
+@media (max-width: 576px) {
+    .navbar .container-fluid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .navbar-brand {
+        margin-right: 0;
+    }
+}
+
+/* HERO */
+.hero-text {
+    background-color: #151515;
+    color: #E5E5E5;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.hero-text h1 {
+    font-weight: bold;
+}
+
+.hero-text p {
+    color: #00E5C3;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+/* MERCHANDISE */
+.featured-merch {
+    background-color: #E5E5E5;
+    color: #151515;
+    padding: 40px 0;
+}
+
+.featured-merch h2 {
+    font-weight: 700;
+}
+
+.featured-merch .card {
+    border: 2px solid #151515;
+    border-radius: 0;
+}
+
+.featured-merch h3 {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.featured-merch .card-body p {
+    font-weight: 700;
+    margin-bottom: 0;
+}
+
+/* MERCHANDISE BUTTON */
+.featured-merch .btn {
+    background-color: #151515;
+    color: #E5E5E5;
+    border-radius: 0;
+    font-weight: 600;
+    padding: 12px 24px;
+}
+
+.featured-merch .btn:hover {
+    background-color: #00E5C3;
+    color: #151515;
+}
+
+/* FOOTER */
+.site-footer {
+    background-color: #151515;
+    color: #E5E5E5;
+    padding: 30px 15px;
+    border-top: 5px solid;
+    border-image: linear-gradient(to right,
+        #00E5C3 33.33%,
+        #FFE000 33.33% 66.66%,
+        #F50078 66.66%) 1;
+}
+
+.footer-links {
+    margin: 15px 0;
+}
+
+.footer-links a {
+    color: #E5E5E5;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 0 8px;
+}
+
+.footer-links a:hover {
+    color: #F50078;
+}
+
+.site-footer p {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+/* PRODUCT CATALOG */
+.product-catalog {
+    background-color: #E5E5E5;
+    color: #151515;
+    padding: 40px 0;
+}
+
+.product-catalog h1 {
+    font-weight: bold;
+}
+
+/* PRODUCT CATALOG CARDS */
+
+.product-catalog .card {
+    border: 2px solid #151515;
+    border-radius: 0;
+    height: 100%;
+}
+
+.product-catalog .card-img-top {
+    height: 300px;
+    object-fit: contain;
+    padding: 15px;
+}
+
+.product-catalog .card h3 {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.product-catalog .card p {
+    font-weight: bold;
+}
+
+/* PRODUCT DESCRIPTIONS */
+
+.product-catalog .card-body .product-description {
+    font-size: 14px;
+    font-weight: 400;
+    color: #555555;
+}
+
+/* ADD TO CART BUTTONS */
+
+.product-catalog .card-body {
+    display: flex;
+    flex-direction: column;
+}
+
+.add-to-cart {
+    margin-top: auto;
+    width: 100%;
+    background-color: #151515;
+    color: #E5E5E5;
+    border-radius: 0;
+    font-weight: 600;
+    padding: 12px;
+}
+
+.add-to-cart:hover {
+    background-color: #00E5C3;
+    color: #151515;
+}
+
+/* CONTACT US PAGE */
+.contact-section {
+    background-color: #E5E5E5;
+    padding: 50px 0;
+}
+
+.contact-section h1 {
+    font-weight: 700;
+}
+
+.contact-section .row {
+    margin-top: 20px;
+}
+
+/* CONTACT INFORMATION */
+.contact-info {
+    background-color: #151515;
+    color: #E5E5E5;
+    padding: 30px;
+    height: 100%;
+    overflow-wrap: anywhere;
+}
+
+.contact-info h2 {
+    color: #00E5C3;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.contact-info h3 {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.contact-info a {
+    color: #00E5C3;
+    font-weight: 600;
+}
+
+/* CONTACT FORM */
+.contact-form {
+    background-color: white;
+    border: 2px solid #151515;
+    padding: 30px;
+}
+
+.contact-form h2 {
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.contact-form label {
+    font-weight: 600;
+}
+
+.contact-form .form-control {
+    border-radius: 0;
+    border: 1px solid #151515;
+}
+
+.contact-form .btn {
+    background-color: #00E5C3;
+    color: #151515;
+    border-radius: 0;
+    font-weight: 700;
+    padding: 12px 25px;
+    width: 100%;
+}
+
+.contact-form .btn:hover {
+    background-color: #151515;
+    color: #E5E5E5;
+}
+
+/* CONTACT MOBILE LAYOUT */
+@media (max-width: 767px) {
+    .contact-info,
+    .contact-form {
+        padding: 20px;
+    }
+}
